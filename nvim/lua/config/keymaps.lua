@@ -52,6 +52,22 @@ map("n", "N", "'nN'[v:searchforward].'zv'", { expr = true, desc = "Prev Search R
 map("x", "N", "'nN'[v:searchforward]", { expr = true, desc = "Prev Search Result" })
 map("o", "N", "'nN'[v:searchforward]", { expr = true, desc = "Prev Search Result" })
 
+-- The wheel scrolls until the last line is at the top of the window. A
+-- terminal's last lines are its prompt and blank rows, so that stop shows an
+-- empty window; stop once the buffer end is in view instead. The wheel
+-- scrolls the window under the mouse, not the current one. Terminal mode is
+-- left out so the wheel still reaches apps that take the mouse, like lazygit.
+map({ "n", "i", "x" }, "<ScrollWheelDown>", function()
+  local win = vim.fn.getmousepos().winid
+  if win ~= 0 then
+    local buf = vim.api.nvim_win_get_buf(win)
+    if vim.bo[buf].buftype == "terminal" and vim.fn.line("w$", win) >= vim.api.nvim_buf_line_count(buf) then
+      return ""
+    end
+  end
+  return "<ScrollWheelDown>"
+end, { expr = true, desc = "Scroll Down (stop at terminal end)" })
+
 -- add undo break-points
 map("i", ",", ",<c-g>u")
 map("i", ".", ".<c-g>u")
