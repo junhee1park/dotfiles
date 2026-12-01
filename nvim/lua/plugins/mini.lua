@@ -3,56 +3,6 @@
 -- mini's main branch is explicitly "beta testing phase" per its docs.
 return {
   {
-    "nvim-mini/mini-git",
-    main = "mini.git",
-    version = "*",
-    lazy = false,
-    opts = {},
-    keys = {
-      { "<leader>ga", "<Cmd>Git diff --cached<CR>", desc = "Added Diff" },
-      { "<leader>gA", "<Cmd>Git diff --cached -- %<CR>", desc = "Added Diff Buffer" },
-      { "<leader>gc", "<Cmd>Git commit<CR>", desc = "Commit" },
-      { "<leader>gC", "<Cmd>Git commit --amend<CR>", desc = "Commit Amend" },
-      { "<leader>gd", "<Cmd>Git diff<CR>", desc = "Diff" },
-      { "<leader>gD", "<Cmd>Git diff -- %<CR>", desc = "Diff Buffer" },
-      {
-        "<leader>gl",
-        [[<Cmd>Git log --pretty=format:\%h\ \%as\ │\ \%s\ <\%an> --topo-order<CR>]],
-        desc = "Log",
-      },
-      {
-        "<leader>gL",
-        [[<Cmd>Git log --pretty=format:\%h\ \%as\ │\ \%s\ <\%an> --topo-order --follow -- %<CR>]],
-        desc = "Log Buffer",
-      },
-      {
-        -- <cWORD> keeps the whole `(#123)` token whatever it is wrapped in, so
-        -- the number survives wherever the cursor sits inside it. Requiring the
-        -- `#` keeps a log line's sha and date columns from matching.
-        "<leader>gp",
-        function()
-          local word = vim.fn.expand("<cWORD>")
-          local pr = word:match("#(%d+)")
-          if not pr then
-            return vim.notify("No PR number: " .. word, vim.log.levels.WARN)
-          end
-          local remote = vim.fn.systemlist({ "git", "remote", "get-url", "origin" })[1] or ""
-          local repo = remote:gsub("^git@(.-):", "https://%1/"):gsub("%.git$", "")
-          vim.ui.open(("%s/pull/%s"):format(repo, pr))
-        end,
-        desc = "Open PR",
-      },
-      {
-        "<leader>gs",
-        function()
-          require("mini.git").show_at_cursor()
-        end,
-        mode = { "n", "x" },
-        desc = "Show At Cursor",
-      },
-    },
-  },
-  {
     "nvim-mini/mini.completion",
     version = "*",
     lazy = false,

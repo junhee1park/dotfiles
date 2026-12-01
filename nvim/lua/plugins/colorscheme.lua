@@ -6,7 +6,7 @@
 -- change_detection watches it: swapping it on disk fires `User LazyReload`, and
 -- the manager below re-applies the colorscheme live -- no restart needed.
 
--- Make diff output (`:Git diff`, `:Git log --patch`) read like `git` in the
+-- Make diff buffers (e.g. `git commit -v`) read like `git` in the
 -- terminal, which prints plain ANSI green for `+` and red for `-` on the
 -- terminal's own background. `terminal_color_*` is that same palette as the
 -- theme publishes it, so it reproduces those colors exactly; theme diff colors

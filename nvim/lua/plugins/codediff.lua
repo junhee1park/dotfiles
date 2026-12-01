@@ -1,6 +1,6 @@
 -- VSCode-style side-by-side diff, review explorer and merge resolution.
--- Complements gitsigns (in-buffer hunks) and mini.git (raw `Git diff`)
--- rather than replacing them: this is the whole-changeset review view.
+-- Complements gitsigns (in-buffer hunks) rather than replacing it: this is
+-- the whole-changeset review view.
 -- The C diff binary is downloaded on first use, so no compiler is needed.
 --
 -- Keymaps are left at their defaults except the two that are bare <leader>

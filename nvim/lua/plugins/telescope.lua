@@ -35,6 +35,8 @@ return {
     { "<leader>fh", "<Cmd>Telescope help_tags<CR>", desc = "Help Tags" },
     { "<leader>fr", "<Cmd>Telescope oldfiles<CR>", desc = "Recent Files" },
     { "<leader>fl", "<Cmd>Telescope resume<CR>", desc = "Last Picker" },
+    { "<leader>gl", "<Cmd>Telescope git_commits<CR>", desc = "Log" },
+    { "<leader>gL", "<Cmd>Telescope git_bcommits<CR>", desc = "Log Buffer" },
     { "grr", "<Cmd>Telescope lsp_references<CR>", desc = "References" },
     { "gri", "<Cmd>Telescope lsp_implementations<CR>", desc = "Implementation" },
     { "grt", "<Cmd>Telescope lsp_type_definitions<CR>", desc = "Type Definition" },
