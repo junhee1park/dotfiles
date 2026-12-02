@@ -32,8 +32,8 @@ checklist under a `#### Before deploy` or `#### After deploy` heading. Leave
 out any heading with nothing under it.
 
 When the diff changes what a user sees, show it in the PR as the project's
-guidance describes. Put the before, from the base branch with the same data
-and theme, next to the after so the reviewer can compare them; a new screen
+guidance describes. Put the before, how it looked before this work with the
+same data and theme, next to the after so the reviewer can compare them; a new screen
 needs only the after. Add a GIF when the change moves, since a still cannot
 show it. Attach images with the `gh image` extension when it is installed.
 Screenshots never hold up the PR: if you skip any or can't capture them, open
