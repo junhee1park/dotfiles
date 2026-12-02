@@ -28,21 +28,22 @@ fastest; add a table or a diagram when it shows the change better than text.
 
 When someone has to do something by hand around the deploy, such as running
 a migration, setting an env var, or turning on a flag, list those steps as a
-checklist under a `Before deploy` or `After deploy` heading. Leave out any
-heading with nothing under it.
+checklist under a bold **Before deploy** or **After deploy** label, not a
+heading. Leave out any label with nothing under it.
 
 When the diff changes what a user sees, show it in the PR as the project's
 guidance describes. Put the before, from the base branch with the same data
 and theme, next to the after so the reviewer can compare them; a new screen
 needs only the after. Add a GIF when the change moves, since a still cannot
-show it. Attach images with the `gh image` extension when it is installed. If
-you can't capture what the guidance asks for, say what you tried and ask how
-to proceed before opening the PR.
+show it. Attach images with the `gh image` extension when it is installed.
+Screenshots never hold up the PR: if you skip any or can't capture them, open
+the PR anyway and say so when you report it.
 
-Report the PR URL.
+Report the PR URL, along with any screenshots you skipped and why.
 
 Don't:
 - Invent a reason for a change you weren't part of; describe what it does.
+- Explain in the PR why it has no screenshots.
 - Report test results or list which tests were added. CI shows the results,
   and the diff shows the tests.
 - Link the Linear issue. The branch name already links it and closes it on
