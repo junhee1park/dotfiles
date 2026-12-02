@@ -28,8 +28,8 @@ fastest; add a table or a diagram when it shows the change better than text.
 
 When someone has to do something by hand around the deploy, such as running
 a migration, setting an env var, or turning on a flag, list those steps as a
-checklist under a bold **Before deploy** or **After deploy** label, not a
-heading. Leave out any label with nothing under it.
+checklist under a `#### Before deploy` or `#### After deploy` heading. Leave
+out any heading with nothing under it.
 
 When the diff changes what a user sees, show it in the PR as the project's
 guidance describes. Put the before, from the base branch with the same data
