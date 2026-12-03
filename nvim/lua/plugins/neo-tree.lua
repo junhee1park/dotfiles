@@ -32,9 +32,11 @@ return {
     filesystem = {
       follow_current_file = { enabled = true },
       use_libuv_file_watcher = true,
+      -- same files as Telescope (lua/search.lua); H shows the rest
       filtered_items = {
         hide_dotfiles = false,
-        hide_gitignored = false,
+        always_show_by_pattern = { ".env*", "*.env" },
+        never_show = { ".git" },
       },
     },
   },

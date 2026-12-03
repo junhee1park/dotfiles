@@ -104,7 +104,7 @@ return {
       },
       dashboard = {
         enabled = true,
-        -- same files/grep as <leader>ff / <leader>fg (dotfiles, <M-h>/<M-i>)
+        -- same files/grep as <leader>ff / <leader>fg (dotfiles, env files)
         preset = {
           pick = function(cmd, opts)
             if cmd == "files" or cmd == "live_grep" then
