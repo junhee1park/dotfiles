@@ -23,8 +23,10 @@ trailing period. It names the branch's change as a whole, not its last commit.
 
 Body: say what the branch changes, and anything a reviewer could misjudge from
 the diff alone, such as an unexpected choice, a constraint the code doesn't
-show, or a sequencing dependency. Keep it short and use whatever form reads
-fastest; add a table or a diagram when it shows the change better than text.
+show, or a sequencing dependency. Leave out what the diff, CI or the issue
+already says: how the code does it, whether it passes, why it was asked for.
+Keep it short and use whatever form reads fastest; add a table or a diagram
+when it shows the change better than text.
 
 When someone has to do something by hand around the deploy, such as setting
 an env var or turning on a flag, list those steps as a checklist under a
