@@ -1,6 +1,6 @@
 ---
-name: create-pr
-description: Open a pull request for the current branch, and decide what goes in its title and body. Use whenever asked to open, create, or raise a PR.
+name: pull-request
+description: Open a pull request for the current branch, and decide what goes in its title and body. Use whenever asked to open, create, or raise a PR, or to rewrite an existing PR's title or body.
 allowed-tools: Bash(gh *) Bash(git *)
 ---
 
@@ -26,10 +26,11 @@ the diff alone, such as an unexpected choice, a constraint the code doesn't
 show, or a sequencing dependency. Keep it short and use whatever form reads
 fastest; add a table or a diagram when it shows the change better than text.
 
-When someone has to do something by hand around the deploy, such as running
-a migration, setting an env var, or turning on a flag, list those steps as a
-checklist under a `#### Before deploy` or `#### After deploy` heading. Leave
-out any heading with nothing under it.
+When someone has to do something by hand around the deploy, such as setting
+an env var or turning on a flag, list those steps as a checklist under a
+`#### Before deploy` or `#### After deploy` heading. Leave out steps the
+deploy runs on its own, such as migrations it applies, and any heading with
+nothing under it.
 
 When the diff changes what a user sees, show it in the PR as the project's
 guidance describes. Put the before, how it looked before this work with the
@@ -44,8 +45,8 @@ Report the PR URL, along with any screenshots you skipped and why.
 Don't:
 - Invent a reason for a change you weren't part of; describe what it does.
 - Explain in the PR why it has no screenshots.
-- Report test results or list which tests were added. CI shows the results,
-  and the diff shows the tests.
+- Report test results, from CI, local runs, or manual checks, or list which
+  tests were added. The body describes the change, not how it was checked.
 - Link the Linear issue. The branch name already links it and closes it on
   merge.
 - Merge the PR or set the Linear issue to Done.
