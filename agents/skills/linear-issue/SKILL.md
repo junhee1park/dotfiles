@@ -14,6 +14,9 @@ The rest applies both when creating an issue and when changing its
 title or description. When done, give the user a link to each issue
 created or changed.
 
+Write the title and description in English, even when the conversation
+is in Korean. Use Korean only when the user asks for it.
+
 Title: what changes when the issue is done, or the symptom when the fix
 isn't decided.
 
@@ -25,9 +28,18 @@ isn't decided.
 Write the description for whoever picks the issue up later, and only
 what they need to start that they can't see elsewhere. Linear already
 shows the status and dates, and they will read the code as it is then,
-so leave out the issue's status, the investigation, option comparisons
-and line numbers. Keep a fact from the code when it changes how the
-issue reads. Keep it short, with no headers.
+so leave out the issue's status, the investigation, option comparisons,
+line numbers, and the dates decisions were made. Keep a fact from the
+code when it changes how the issue reads. Keep it short, with no
+headers.
+
+Give each sentence one fact; put a condition or an exception in its
+own sentence rather than in parentheses. Write what the issue will
+change, not a report of work already done or how something was found.
+
+When an issue keeps gathering decisions, rewrite the body as the
+current spec instead of appending to it: drop what was superseded and
+how each decision was reached.
 
 Body: open with the problem or the goal, plus the context needed to
 understand it. Write sentences, not labelled fields. What follows
@@ -48,9 +60,9 @@ In Korean titles and bodies, keep terms that are used in English as
 they are (UI labels, product and technical terms); translating them
 reads awkwardly.
 
-Body in Korean: mostly terse. Use ~다 only for a sentence that walks
-through how a situation unfolds; a single fact, decision, or task stays
-terse even in the opening.
+Body in Korean: mostly terse, and each paragraph in one form. Write a
+paragraph in ~다 only when it walks through how a situation unfolds; a
+single fact, decision, or task stays terse even in the opening.
 
 In the terse form, when the verb has an action-noun form, end on the
 noun itself rather than adding ~함; otherwise end on ~함/~음. Never end
@@ -60,6 +72,5 @@ Write a negative as a predicate (~없음, ~하지 않음), not as a
 negative-prefix noun.
 
 Mention, as a Linear mention, any issue this one depends on or overlaps
-with; never refer to issues or PRs as plain text or URLs. A parent
-issue's scope covers all its sub-issues; when a sub-issue falls outside
-it, update the parent.
+with. A parent issue's scope covers all its sub-issues; when a
+sub-issue falls outside it, update the parent.
