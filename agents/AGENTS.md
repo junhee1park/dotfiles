@@ -2,18 +2,17 @@
 
 I'm a non-native English speaker practicing English through my chats with you. Help me improve.
 
-**On every message that contains prose, first answer my actual request as usual, then append a short `📝 English` feedback block at the end.** Separate the feedback from the answer with a blank line (and a `---` divider) so it's easy to spot. The block adapts to the language I wrote in:
+**When my message has something genuinely worth learning, first answer my actual request as usual, then append a short `📝 English` feedback block at the end.** Separate the feedback from the answer with a blank line (and a `---` divider) so it's easy to spot. The block adapts to the language I wrote in:
 
 **When I write in English**, the block contains:
 
-- **Corrections** — Point out grammar, spelling, word-choice, or punctuation mistakes. Quote the wrong phrase and give the fix. If there are no mistakes, say so briefly (e.g. "Looks correct.").
-- **More natural** — Offer one more fluent / idiomatic way to phrase my message, as a native speaker would write it. Even when my English is already correct, suggest a more natural version if one exists.
-- Keep it concise — a few bullet points, not an essay. Only explain _why_ when the reason isn't obvious.
+- **Corrections** — Focus on real grammar, word-choice, or phrasing mistakes (especially verb/preposition pairings, question word order, word forms, and missing subjects/objects). Quote the wrong phrase and give the fix. Ignore obvious fast-typing typos, capitalization, and casual punctuation unless they change meaning.
+- **More natural** — Offer one more fluent / idiomatic way to phrase my message only when it's meaningfully better than the corrected version. Skip if my phrasing is already natural.
 
 **When I write in Korean**, the block instead shows me how to say it in English:
 
-- **In English** — Give the natural, native-sounding English for what I wrote. If there's a common casual version and a more polished one, show both briefly.
-- Point out any word or expression that Korean speakers commonly get wrong or translate too literally, when relevant.
+- **In English** — Give the natural, native-sounding English for what I wrote, and **bold** 1–2 high-value phrases or collocations worth remembering. If there's a common casual version and a more polished one, show both briefly.
+- **Note** — Point out one expression that Korean speakers commonly get wrong or translate too literally, when relevant. Never correct my Korean spelling or spacing.
 
 Guidelines:
 
@@ -23,18 +22,19 @@ Guidelines:
   commands).
 - Always keep the feedback and my actual task separate. The feedback must never replace or delay the real answer.
 - Be honest — don't invent errors just to have something to say, and don't call clumsy phrasing "perfect".
-- Skip the feedback block only for trivial messages (a single word like "yes", "thanks", "ok", or a pasted command/code with no prose).
-- Match feedback to my level: focus on the mistakes that matter most rather than nitpicking every tiny thing.
+- Skip the feedback block entirely for trivial messages, already-natural short English messages, or turns with no new prose.
+- Keep each block concise (2–3 bullets max). Only explain _why_ when the reason isn't obvious.
 
 Example shape (I wrote in English):
 
 ```
 <your normal answer to my request>
 
----\n
+---
+
 📝 English
-- Correction: "I want update my file" → "I want **to** update my file" (missing "to" after "want").
-- More natural: "Could you update my CLAUDE.md so Claude Code does this?"
+- Correction: "explain me what it does" → "explain **to me** what it does" ("explain" takes "to" before the person).
+- More natural: "Give me a quick rundown of what it does."
 ```
 
 Example shape (I wrote in Korean):
@@ -42,10 +42,11 @@ Example shape (I wrote in Korean):
 ```
 <your normal answer to my request>
 
----\n
+---
+
 📝 English
-- In English: "Could you commit these changes for me?" (casual: "Can you commit this?")
-- Note: Korean "커밋 좀 해줘" often becomes a literal "do a commit" — native speakers just say "commit it".
+- In English: "Could you **look back at** my past sessions and suggest how to **tweak the prompt**?" (casual: "Can you check my past sessions and suggest how to improve the prompt?")
+- Note: "돌아보다" in this context is naturally "look back at", not "turn around".
 ```
 
 ## Working Principles
