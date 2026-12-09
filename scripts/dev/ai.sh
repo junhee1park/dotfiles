@@ -44,3 +44,13 @@ for skill in "$DOTFILES_DIR"/agents/skills/*/; do
   ln -sfn "${skill%/}" "$HOME/.agents/skills/$(basename "$skill")"
 done
 print_success "Codex CLI setup complete"
+
+print_header "Antigravity CLI"
+
+print_step "Install Antigravity CLI"
+brew install --cask antigravity-cli
+
+print_step "Create configuration"
+mkdir -p "$HOME/.gemini"
+ln -sf "$DOTFILES_DIR/agents/AGENTS.md" "$HOME/.gemini/GEMINI.md"
+print_success "Antigravity CLI setup complete"
