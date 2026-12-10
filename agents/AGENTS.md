@@ -124,3 +124,15 @@ profile fits, ask me to create one:
 ```bash
 agent-browser auth save <name> --url <login-url> --username <user> --password-stdin
 ```
+
+## Desktop Automation
+
+For desktop apps, choose between `agent-desktop` and built-in computer-use
+by what the task needs:
+
+- `agent-desktop` when the app exposes its controls in the accessibility
+  tree. It runs headless and verifies each action.
+- Computer-use when the UI is visual or custom-rendered, or the tree is too
+  thin to act on.
+
+Electron apps go through `agent-browser`.
