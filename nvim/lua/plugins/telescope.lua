@@ -35,6 +35,13 @@ return {
     { "<leader>fh", "<Cmd>Telescope help_tags<CR>", desc = "Help Tags" },
     { "<leader>fr", "<Cmd>Telescope oldfiles<CR>", desc = "Recent Files" },
     { "<leader>fl", "<Cmd>Telescope resume<CR>", desc = "Last Picker" },
+    {
+      "<leader>fk",
+      function()
+        require("keymap_search").open()
+      end,
+      desc = "Keymaps",
+    },
     { "<leader>gl", "<Cmd>Telescope git_commits<CR>", desc = "Log" },
     { "<leader>gL", "<Cmd>Telescope git_bcommits<CR>", desc = "Log Buffer" },
     { "grr", "<Cmd>Telescope lsp_references<CR>", desc = "References" },
