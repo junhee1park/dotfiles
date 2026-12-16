@@ -33,7 +33,7 @@ return {
     { "<leader>fg", grep, desc = "Grep Live" },
     { "<leader>fb", "<Cmd>Telescope buffers<CR>", desc = "Buffers" },
     { "<leader>fh", "<Cmd>Telescope help_tags<CR>", desc = "Help Tags" },
-    { "<leader>fr", "<Cmd>Telescope oldfiles<CR>", desc = "Recent Files" },
+    { "<leader>fr", "<Cmd>Telescope oldfiles cwd_only=true<CR>", desc = "Recent Files" },
     { "<leader>fl", "<Cmd>Telescope resume<CR>", desc = "Last Picker" },
     {
       "<leader>fk",

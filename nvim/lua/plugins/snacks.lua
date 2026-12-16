@@ -104,38 +104,18 @@ return {
       },
       dashboard = {
         enabled = true,
-        -- same files/grep as <leader>ff / <leader>fg (dotfiles, env files)
+        -- same files/grep as <leader>ff / <leader>fg (dotfiles, env files);
+        -- recent files only from the cwd
         preset = {
           pick = function(cmd, opts)
             if cmd == "files" or cmd == "live_grep" then
               require("search").search(cmd == "files" and "find_files" or cmd, opts)
+            elseif cmd == "oldfiles" then
+              require("telescope.builtin").oldfiles(vim.tbl_extend("force", opts or {}, { cwd_only = true }))
             else
               require("telescope.builtin")[cmd](opts)
             end
           end,
-        },
-        -- the docs' `advanced` example minus its colorscript pane; pane 2
-        -- folds under pane 1 when the window is too narrow for both
-        sections = {
-          { section = "header" },
-          { section = "keys", gap = 1, padding = 1 },
-          { pane = 2, icon = " ", title = "Recent Files", section = "recent_files", indent = 2, padding = 1 },
-          { pane = 2, icon = " ", title = "Projects", section = "projects", indent = 2, padding = 1 },
-          {
-            pane = 2,
-            icon = " ",
-            title = "Git Status",
-            section = "terminal",
-            enabled = function()
-              return require("snacks").git.get_root() ~= nil
-            end,
-            cmd = "git status --short --branch --renames",
-            height = 5,
-            padding = 1,
-            ttl = 5 * 60,
-            indent = 3,
-          },
-          { section = "startup" },
         },
       },
       -- gutter layout: [mark/sign] [number] [fold/git]; closed-fold icons come
