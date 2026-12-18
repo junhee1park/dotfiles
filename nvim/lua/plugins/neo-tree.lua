@@ -29,6 +29,10 @@ return {
         ["t"] = "none",
       },
     },
+    -- ignored files are already dimmed; the icon renders at uneven sizes
+    default_component_configs = {
+      git_status = { symbols = { ignored = "" } },
+    },
     filesystem = {
       follow_current_file = { enabled = true },
       use_libuv_file_watcher = true,
