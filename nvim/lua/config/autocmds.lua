@@ -22,6 +22,15 @@ vim.api.nvim_create_autocmd("TextYankPost", {
   end,
 })
 
+-- no completion popup in input prompts, as mini.completion does for TelescopePrompt
+vim.api.nvim_create_autocmd("FileType", {
+  group = augroup("prompt_no_completion"),
+  pattern = { "neo-tree-popup", "snacks_input" },
+  callback = function(args)
+    vim.b[args.buf].minicompletion_disable = true
+  end,
+})
+
 -- resize splits if window got resized
 vim.api.nvim_create_autocmd("VimResized", {
   group = augroup("resize_splits"),
