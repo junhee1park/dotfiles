@@ -17,18 +17,22 @@ stale before anyone starts, so leave the section out when nothing was
 decided.
 
 The core is for whoever picks the issue up later: what they need to
-understand it that they can't see elsewhere. Open with the problem or the
-goal, plus the context needed to understand it. Leave out how it will be
+understand it that they can't see elsewhere. Lead with the point: the
+title and the first paragraph alone should tell what is wrong or what
+changes. The context and evidence come after. Leave out how it will be
 built. Linear already shows the status and dates, and they will read the
 code as it is then, so leave out the issue's status, the investigation,
 option comparisons, line numbers, and the dates decisions were made. Keep
-a fact from the code when it changes how the issue reads.
+a fact from the code when it changes how the issue reads. Say what is in
+and out of scope together, in one place.
 
 When only a problem or symptom is known, say where and when it happens,
 and what was and wasn't checked. Add a direction only if one was
 discussed: state the change itself as something that could be done (in
 Korean, end it with ~할 수 있음), without labelling it an option or
-marking it undecided.
+marking it undecided. Keep evidence to what makes the problem and its
+scope believable: summarize numbers, and leave out reproduction steps
+and case-by-case analysis.
 
 Details hold what the user decided beyond the core, so the work can be
 built without asking again. That includes how to verify the work: name a
