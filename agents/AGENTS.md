@@ -86,9 +86,9 @@ intended for an issue description or comment to Linear storage and embed the
 returned asset URL in Markdown. Do not use `attachmentCreate` for these inline
 images.
 
-## Browser Automation
+## Browser Testing
 
-Use `agent-browser` for browser work.
+Use `agent-browser` only for browser testing. The instructions below apply to browser tests.
 
 Personal automation always uses a persistent profile:
 
